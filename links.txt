@@ -1,0 +1,41 @@
+ <link href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+
+https://duck.school/image/logo.png
+
+https://duck.school/image/duck-portrait.png
+
+<svg class="ellipse-label__frame" width="113" height="99" viewBox="0 0 113 99" fill="none" xmlns="http://www.w3.org/2000/svg" data-v-99d89038=""><path class="anim-path" d="M70.2954 74.507C58.6471 80.9638 46.5573 83.9735 36.4414 83.6421C26.3137 83.3102 18.26 79.6406 14.4966 72.8512C10.7332 66.0619 11.889 57.2873 16.9744 48.5226C22.0539 39.7683 31.0129 31.1105 42.6612 24.6537C54.3096 18.1969 66.3993 15.1872 76.5152 15.5187C86.6429 15.8505 94.6967 19.5201 98.4601 26.3095C102.223 33.0989 101.068 41.8734 95.9822 50.6381C90.9027 59.3925 81.9437 68.0503 70.2954 74.507Z" stroke="#202023" data-v-99d89038="" stroke-dashoffset="0" stroke-dasharray="100" pathLength="100"></path></svg>
+
+https://duck.school/_ipx/w_230&f_webp&q_100/https://api.duck.school/uploads/small_2023_03_20_15_28_46_4d9be7c524.jpg
+
+https://duck.school/_ipx/w_230&f_webp&q_100/https://api.duck.school/uploads/small_IMAGE_2023_03_18_09_50_41_63d829b229.jpg
+
+https://duck.school/_ipx/w_230&f_webp&q_100/https://api.duck.school/uploads/small_photo_2023_12_13_07_50_43_5afe016b2c.jpeg
+
+https://duck.school/_ipx/w_230&f_webp&q_100/https://api.duck.school/uploads/small_2023_03_20_15_28_46_4d9be7c524.jpg
+
+https://duck.school/_ipx/w_230&f_webp&q_100/https://api.duck.school/uploads/small_IMG_6630_17b86d2708.JPG
+
+https://duck.school/image/duck-portrait.png
+
+<svg class="ellipse-label__frame" width="113" height="99" viewBox="0 0 113 99" fill="none" xmlns="http://www.w3.org/2000/svg" data-v-99d89038=""><path class="anim-path" d="M70.2954 74.507C58.6471 80.9638 46.5573 83.9735 36.4414 83.6421C26.3137 83.3102 18.26 79.6406 14.4966 72.8512C10.7332 66.0619 11.889 57.2873 16.9744 48.5226C22.0539 39.7683 31.0129 31.1105 42.6612 24.6537C54.3096 18.1969 66.3993 15.1872 76.5152 15.5187C86.6429 15.8505 94.6967 19.5201 98.4601 26.3095C102.223 33.0989 101.068 41.8734 95.9822 50.6381C90.9027 59.3925 81.9437 68.0503 70.2954 74.507Z" stroke="#202023" data-v-99d89038="" stroke-dashoffset="0" stroke-dasharray="100" pathLength="100"></path></svg>
+
+https://duck.school/_ipx/w_960&f_webp&q_90/https://api.duck.school/uploads/Add_a_subtitle_2_105b73537e.png
+
+https://duck.school/_ipx/w_960&f_webp&q_90/https://api.duck.school/uploads/Group_483594_1_5eebbdf66d.png
+
+https://duck.school/_ipx/w_960&f_webp&q_90/https://api.duck.school/uploads/Frame_6_1_1ec214c073.jpg
+
+https://duck.school/_ipx/w_960&f_webp&q_90/https://api.duck.school/uploads/Julia_C2_36c3cd8164.jpg
+
+<svg width="361" height="86" viewBox="0 0 361 86" fill="none" xmlns="http://www.w3.org/2000/svg" data-v-80101600=""><path class="contact__title-path" d="M28.6285 24.079C-12.3715 35.079 -38.6715 59.779 184.128 70.579C338.128 80.079 474.628 -3.92101 211.628 2.07899C-51.3716 8.07899 -75.8716 112.579 202.128 76.579C295.328 59.7571 315.295 48.2365 313.628 44.579" stroke="#E1FF01" stroke-width="2" stroke-linecap="round" data-v-80101600="" stroke-dashoffset="0" stroke-dasharray="1000" pathLength="1000"></path></svg>
+
+<script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js" integrity="sha512-EZI2cBcGPnmR89wTgVnN3602Yyi7muWo8y1B3a8WmIv1J9tYG+udH4LvmYjLiGp37yHB7FfaPBo8ly178m9g4Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js" integrity="sha512-OzC82YiH3UmMMs6Ydd9f2i7mS+UFL5f977iIoJ6oy07AJT+ePds9QOEtqXztSH29Nzua59fYS36knmMcv79GOg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+JS:
+https://duck.school/image/duck-step.svg
+
+https://duck.school/sequence/duck_mobile_compressed_2x/Duck_${index.toString().padStart(5, 0)}.webp
